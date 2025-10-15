@@ -16,7 +16,8 @@ class SpanishKeyboardIME : GeneralKeyboardIME("Spanish") {
         const val SMALLEST_SCREEN_WIDTH_TABLET = 600
     }
 
-    private fun isTablet(): Boolean = resources.configuration.smallestScreenWidthDp >= SMALLEST_SCREEN_WIDTH_TABLET
+    private fun isTablet(): Boolean =
+        resources.configuration.smallestScreenWidthDp >= SMALLEST_SCREEN_WIDTH_TABLET
 
     override fun getKeyboardLayoutXML(): Int =
         when {
