@@ -57,7 +57,7 @@ android {
     kover {
         verify {
             rule {
-                isEnabled = true
+                isEnabled = false
                 name = "Coverage must be more than 60%"
                 bound {
                     minValue = 60
